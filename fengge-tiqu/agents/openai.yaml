@@ -1,0 +1,7 @@
+interface:
+  display_name: "风格提取 / Fengge Tiqu"
+  short_description: "明确入口：风格提取、风格建档、提示词生成与生图"
+  default_prompt: "Use $fengge-tiqu to extract a reusable style profile from my image or video references, then generate prompts in that style."
+
+policy:
+  allow_implicit_invocation: true

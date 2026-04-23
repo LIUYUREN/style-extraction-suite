@@ -1,0 +1,7 @@
+interface:
+  display_name: "风格提取 / 设计风格 / Media Style Archive"
+  short_description: "提取画风或设计风格，支持组合选择、聚合 style design 与可视化交互"
+  default_prompt: "Use $media-style-archive to extract a render style or design style from my references, then combine saved archives into a final prompt or continue image generation in Codex."
+
+policy:
+  allow_implicit_invocation: true

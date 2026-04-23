@@ -1,0 +1,7 @@
+interface:
+  display_name: "Tu / 图 / 风格与设计"
+  short_description: "短入口：画风提取、设计风格提取、风格组合与提示词生图"
+  default_prompt: "Use $tu to extract a render style or design style, present a visual selection board if needed, then generate a final prompt or continue image generation in Codex."
+
+policy:
+  allow_implicit_invocation: true

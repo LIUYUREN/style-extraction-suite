@@ -1,0 +1,5 @@
+.DS_Store
+*.pyc
+__pycache__/
+style-extraction-suite-plugin.zip
+media-style-archive/projects/

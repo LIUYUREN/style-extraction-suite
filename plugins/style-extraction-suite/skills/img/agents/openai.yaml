@@ -1,0 +1,7 @@
+interface:
+  display_name: "Img / 风格提取"
+  short_description: "Short trigger: img style archive, prompt generation, and image creation"
+  default_prompt: "Use $img to extract a reusable visual style from my references and generate prompts in that saved style."
+
+policy:
+  allow_implicit_invocation: true

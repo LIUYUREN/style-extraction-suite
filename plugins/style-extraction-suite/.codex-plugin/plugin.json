@@ -1,0 +1,37 @@
+{
+  "name": "style-extraction-suite",
+  "version": "0.2.0",
+  "description": "Team plugin for style extraction, style archives, prompt generation, and Codex image workflows.",
+  "homepage": "https://github.com/LIUYUREN/style-extraction-suite",
+  "repository": "https://github.com/LIUYUREN/style-extraction-suite",
+  "author": {
+    "name": "Yuren Team",
+    "url": "https://github.com/LIUYUREN"
+  },
+  "license": "Proprietary",
+  "keywords": [
+    "style-extraction",
+    "design-style",
+    "prompt-generation",
+    "gpt-image-2",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "风格提取",
+    "shortDescription": "提取画风与设计风格，支持风格聚合、组合选择与多模型提示词",
+    "longDescription": "A team plugin that packages render-style extraction, design-style archives, style-design synthesis, visual selection workflows, reusable prompt composition, and Codex image generation helpers.",
+    "developerName": "Yuren Team",
+    "category": "Creative",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $fengge-tiqu to extract a reusable visual style from my references.",
+      "Use $tu to extract a render style or design style, then combine them into a final prompt.",
+      "Use $img to optimize an existing image prompt without changing the core request."
+    ],
+    "brandColor": "#C96F38"
+  }
+}
